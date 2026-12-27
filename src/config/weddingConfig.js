@@ -32,7 +32,7 @@ const weddingConfig = {
   },
 
   // Hashtag & Folder
-  hashtag: "#anandit",
+  hashtag: "#ANANDIT",
   hashtagFolder: "anandit", // Folder name for images
 
   // Event Dates
@@ -123,7 +123,11 @@ const weddingConfig = {
       id: 4,
       title: "Discovering Similarities",
       date: "2026",
-      description: "He was a solo traveller who found joy in wandering unknown paths, while she feared being alone but loved creating worlds with her imagination. He prayed to Lord Shiva; she found peace in the hymns of the Gurudwara. Both were jolly, family-loving souls who believed in 11:11 wishes—and yes, both screamed at the sight of a lizard!",
+      description: `What makes them even more special is how much they have in common! ❤️
+
+        They both went to the same school, share the same values and believe in staying loyal to the people they love. Both have beautiful smiles, honest hearts and a genuine nature. And when it comes to food, well, they are equally big-time foodies! 😂
+
+        Two people with similar hearts, shared values and a love for life’s little joys. Maybe that’s what makes their bond so effortless – they’re not just in love, they’re also best friends who understand each other in so many ways. ❤️`,
       image: "/images/anandit/timeline/4.jpg",
       emoji: "🦎"
     },
