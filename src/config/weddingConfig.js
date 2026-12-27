@@ -1,7 +1,7 @@
 // BACKUP CONFIG - Shubham & Rakshita Wedding
-// Configuration for #RakShuDaViah
+// Configuration for #anandit
 // To use this config: Copy entire content to weddingConfig.js
-// Make sure to add images to /public/images/rakshudaviah/ first
+// Make sure to add images to /public/images/anandit/ first
 
 const weddingConfig = {
   // Theme Selection - Choose your visual theme!
@@ -14,58 +14,58 @@ const weddingConfig = {
   // Couple Details
   couple: {
     bride: {
-      fullName: "Rakshita",
-      firstName: "Rakshita",
-      nickname: "Rak",
-      bio: "A beautiful soul with a heart full of dreams. A dietician by profession and a fairy-tale believer by nature, she's bubbly, jolly, and spreads happiness wherever she goes. She finds joy in sunsets, comfort in a cup of tea, and happiness in shopping, living life with warmth, laughter, and endless love 🤍",
-      image: "/images/rakshudaviah/couple/bride.jpg"
+      fullName: "Nandini Verma",
+      firstName: "Nandini",
+      nickname: "Nandu",
+      bio: "Meet Nandini – a little sunshine wrapped in the most beautiful smile! ❤️ She’s bubbly, sweet, full of life and truly a girl’s girl. The kind of person who makes everyone feel special just by being around. Her mesmerising smile can light up a room, but it’s her beautiful heart that makes her even more special. Loyal to the core, genuine in her relationships and always there for her people. She’s got a little messy side too, but that’s just part of her charm! A perfect blend of beauty, kindness, craziness and warmth, Nandini is truly one of a kind. ✨",
+      image: "/images/anandit/couple/bride.jpeg"
     },
     groom: {
-      fullName: "Shubham",
-      firstName: "Shubham",
-      nickname: "Shu",
-      bio: "A soul rooted in faith and spirituality, guided by belief and inner calm. A highly skilled and dedicated software engineer by profession, he balances precision with purpose. A passionate solo traveler and a true foodie at heart, he values honesty, simplicity, and genuine human connections, living life with quiet strength, humility, and warmth ♥️",
-      image: "/images/rakshudaviah/couple/groom.jpg"
+      fullName: "Ankit Bajaj",
+      firstName: "Ankit",
+      nickname: "Akku",
+      bio: "Meet Ankit – the guy who can make anyone laugh with his humour and charm! A perfect combination of good looks, a kind heart and a great sense of humour. He’s hardworking, ambitious and someone who believes in giving his best in everything he does. Loving, loyal and always ready to lend a helping hand, he is the kind of person everyone feels lucky to have around. Deeply connected to his family, he values relationships and makes sure his loved ones always feel cared for. Handsome on the outside, even more beautiful at heart – that’s Ankit for you! ",
+      image: "/images/anandit/couple/groom.jpeg"
     },
     // Image object-fit: 'cover' (default, crops to fill) or 'contain' (fits entire image)
     // imageObjectFit: "cover" // Optional: defaults to 'cover' if not specified
   },
 
   // Hashtag & Folder
-  hashtag: "#RakShuDaViah",
-  hashtagFolder: "rakshudaviah", // Folder name for images
+  hashtag: "#anandit",
+  hashtagFolder: "anandit", // Folder name for images
 
   // Event Dates
   dates: {
     engagement: {
-      date: "2025-10-04",
-      displayDate: "4th October 2025",
+      date: "2027-02-24",
+      displayDate: "24th February 2027",
       hasHappened: true
     },
     wedding: {
-      date: "2026-02-11",
-      displayDate: "Wednesday, February 11, 2026",
-      shortDate: "11.02.2026",
+      date: "2027-02-25",
+      displayDate: "Wednesday, February 25, 2027",
+      shortDate: "25.02.2027",
       time: "20:00:00",
       displayTime: "Dinner & Celebration",
       calendarMonth: "FEB",
-      calendarDay: "11"
+      calendarDay: "25"
     }
   },
 
   // Venue Details
   venue: {
-    name: "The Royal Hall",
-    address: "Chevron, Noida",
+    name: "The Weddings Dot",
+    address: "Greater Noida",
     state: "Uttar Pradesh",
     country: "India",
-    fullAddress: "The Royal Hall, Chevron, Noida",
-    mapsUrl: "https://maps.app.goo.gl/t6EMifRzx95FigeW9?g_st=ipc"
+    fullAddress: "The Weddings Dot, Greater Noida",
+    mapsUrl: "https://maps.app.goo.gl/tfCRA9PCpogiokg68"
   },
 
   // Website Details
   website: {
-    url: "https://rakshudaviah.vercel.app/",
+    url: "https://anandit.vercel.app/",
     title: (hashtag, bride, groom) => `${hashtag} | ${bride} & ${groom} Wedding`,
     description: (bride, groom, date, venue) =>
       `Join us in celebrating the wedding of ${bride} & ${groom} on ${date} at ${venue}`
@@ -74,14 +74,14 @@ const weddingConfig = {
   // Hero Section
   hero: {
     subtitle: "Together Forever",
-    backgroundImage: "/images/rakshudaviah/hero/wedding-hero.jpg"
+    backgroundImage: "/images/anandit/hero/wedding-hero.jpg"
   },
 
   // Story Section
   story: {
     quote: "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine.",
     quoteAuthor: "Maya Angelou",
-    backgroundImage: "/images/rakshudaviah/hero/love-story-bg.jpg",
+    backgroundImage: "/images/anandit/hero/love-story-bg.jpg",
     largeQuote: "Love is not about how many days, months, or years you have been together. Love is about how much you love each other every single day."
   },
 
@@ -90,73 +90,81 @@ const weddingConfig = {
     {
       id: 1,
       title: "Our First Meet",
-      date: "2025",
-      description: "Our first meeting unfolded quietly, wrapped in faith and calm. We began by seeking blessings at the Hanuman Mandir, followed by sharing warm kachoris that sparked easy smiles. The journey then led us to a Gurudwara, where we bowed our heads in gratitude and shared kada prasad together. In those serene moments, comfort replaced nerves, and a gentle connection found its way into our hearts.",
-      image: "/images/rakshudaviah/timeline/1.jpg",
+      date: "2016",
+      description: "It all began with a simple coffee date at CCD! ☕❤️ Two people, a table full of conversations, endless laughter and a little spilling of secrets. What was supposed to be just a casual meet slowly turned into something special. Between sips of coffee, sharing stories, teasing each other and discovering little things about one another, they found a connection that felt effortless. Neither knew that this little coffee date would become such a precious memory in their love story. From strangers discovering each other’s secrets to two hearts choosing each other, their first coffee became the beginning of forever! ✨",
+      image: "/images/anandit/timeline/1.jpg",
       emoji: "🙏"
     },
     {
       id: 2,
       title: "Our Roka Ceremony",
-      date: "4th October 2025",
-      description: "On 4th October, surrounded by our closest family and relatives, our roka ceremony unfolded in an atmosphere of love and blessings. With heartfelt rituals, smiling faces, and gentle laughter, two families came together as one. In that moment, promises were sealed, hearts felt lighter, and our journey toward forever took a beautiful, meaningful step forward—wrapped in warmth, tradition, and togetherness.",
-      image: "/images/rakshudaviah/timeline/2.jpg",
+      date: "12 December 2026",
+      description: "On 12th December, surrounded by our closest family and relatives, our roka ceremony unfolded in an atmosphere of love and blessings. With heartfelt rituals, smiling faces, and gentle laughter, two families came together as one. In that moment, promises were sealed, hearts felt lighter, and our journey toward forever took a beautiful, meaningful step forward—wrapped in warmth, tradition, and togetherness.",
+      image: "/images/anandit/timeline/2.jpg",
       emoji: "💍"
     },
     {
       id: 3,
-      title: "11:11 – Written by the Universe",
-      date: "2025",
-      description: "We've always believed in the magic of 11:11 — a quiet reminder that the universe listens. Every moment, every step, seemed perfectly timed, as if unseen forces were gently guiding us toward each other. What felt like coincidence slowly revealed itself as destiny. In trusting these cosmic signs, we realized our meeting wasn't accidental — it was meant to be, written softly by the universe itself. ✨🤍",
-      image: "/images/rakshudaviah/timeline/3.jpg",
+      title: "12:12 – Written by the Universe",
+      date: "2026",
+      description: `12.12 at 12:12 – perhaps just a coincidence, or maybe a little sign from the universe! ✨
+
+        The number 12:12 is believed to symbolise new beginnings, harmony and alignment. And what could be more beautiful than beginning a new journey together on a date and time that carries such a lovely meaning?
+
+        Two individuals, two families and two lives coming together to create one beautiful forever.
+
+        Maybe the universe chose this little moment to make their beginning even more special.
+
+        A perfect 12:12 moment for a lifetime of togetherness! ❤️`,
+      image: "/images/anandit/timeline/3.jpg",
       emoji: "✨"
     },
     {
       id: 4,
       title: "Discovering Similarities",
-      date: "2025",
+      date: "2026",
       description: "He was a solo traveller who found joy in wandering unknown paths, while she feared being alone but loved creating worlds with her imagination. He prayed to Lord Shiva; she found peace in the hymns of the Gurudwara. Both were jolly, family-loving souls who believed in 11:11 wishes—and yes, both screamed at the sight of a lizard!",
-      image: "/images/rakshudaviah/timeline/4.jpg",
+      image: "/images/anandit/timeline/4.jpg",
       emoji: "🦎"
     },
     {
       id: 5,
       title: "The Perfect Moment",
-      date: "2025",
+      date: "2026",
       description: "In a place that held beauty and meaning, [GROOM_FIRSTNAME] carefully planned the most important moment of his life. With a heart full of love and nervous excitement, he chose this special spot to ask [BRIDE_FIRSTNAME] to be his forever. The setting was perfect, the moment was magical, and her 'Yes' made everything complete. This is where their forever truly began.",
-      image: "/images/rakshudaviah/timeline/5.jpg",
+      image: "/images/anandit/timeline/5.jpg",
       emoji: "💐"
     },
     {
       id: 6,
       title: "Forever Begins",
-      date: "2025",
+      date: "2026",
       description: "What began as an arranged meeting slowly unfolded into a connection filled with faith, comfort, and quiet understanding. Guided by blessings, families, and perfectly timed moments, we chose each other with open hearts. In trusting the journey and the universe's plan, we found something real and lasting. Not just a beginning, but a promise—our forever starts here, rooted in love, respect, and togetherness.",
-      image: "/images/rakshudaviah/timeline/6.jpg",
+      image: "/images/anandit/timeline/6.jpg",
       emoji: "💍"
     }
   ],
 
   // Photo Gallery
   gallery: [
-    { url: "/images/rakshudaviah/gallery/1.jpg", caption: "Our Moments" },
-    { url: "/images/rakshudaviah/gallery/2.jpg", caption: "Together" },
-    { url: "/images/rakshudaviah/gallery/3.jpg", caption: "Memories" },
-    { url: "/images/rakshudaviah/gallery/4.jpg", caption: "Happiness" },
-    { url: "/images/rakshudaviah/gallery/5.jpg", caption: "Love" },
-    { url: "/images/rakshudaviah/gallery/6.jpg", caption: "Forever" },
-    { url: "/images/rakshudaviah/gallery/7.jpg", caption: "Us" }
+    { url: "/images/anandit/gallery/1.jpg", caption: "Our Moments" },
+    { url: "/images/anandit/gallery/2.jpg", caption: "Together" },
+    { url: "/images/anandit/gallery/3.jpg", caption: "Memories" },
+    { url: "/images/anandit/gallery/4.jpg", caption: "Happiness" },
+    { url: "/images/anandit/gallery/5.jpg", caption: "Love" },
+    { url: "/images/anandit/gallery/6.jpg", caption: "Forever" },
+    { url: "/images/anandit/gallery/7.jpg", caption: "Us" }
   ],
 
   // Invitation
   invitation: {
-    videoUrl: "/videos/rakshudaviah/invitation.mp4",
-    thumbnailImage: "/images/rakshudaviah/gallery/6.jpg",
+    videoUrl: "/videos/anandit/invitation.mp4",
+    thumbnailImage: "/images/anandit/gallery/6.jpg",
   },
 
   // Social Media Preview Image
   socialPreview: {
-    image: "/images/rakshudaviah/gallery/3.jpg",
+    image: "/images/anandit/gallery/3.jpg",
     width: "1200",
     height: "630"
   }
